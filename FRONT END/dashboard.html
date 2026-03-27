@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - TruckMatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <a href="main.html" class="logo"><h3>🚛 TruckMatch</h3></a>
+        <a href="#">Dashboard</a>
+        <a href="#">Available Trucks</a>
+        <a href="main.html">Logout</a>
+    </aside>
+    
+    <div class="main-content">
+
+        <header class="topbar">
+            <h1>Dashboard</h1>
+            <p>Welcome, Admin</p>
+        </header>
+
+        <div class="cards">
+            <div class="card-box">
+                <h3>Total Trucks</h3>
+                <p>120</p>
+            </div>
+
+            <div class="card-box">
+                <h3>Available</h3>
+                <p>75</p>
+            </div>
+
+            <div class="card-box">
+                <h3>In Use</h3>
+                <p>45</p>
+            </div>
+
+            <div class="card-box">
+                <h3>Deliveries Today</h3>
+                <p>32</p>
+            </div>
+        </div>
+
+        <div class="table-section">
+            <h2>Recent Allocations</h2>
+
+            <table>
+                <tr>
+                    <th>Truck</th>
+                    <th>Driver</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>Truck 01</td>
+                    <td>Juan Dela Cruz</td>
+                    <td>In Use</td>
+                </tr>
+
+                <tr>
+                    <td>Truck 02</td>
+                    <td>Maria Santos</td>
+                    <td>Available</td>
+                </tr>
+
+                <tr>
+                    <td>Truck 03</td>
+                    <td>Pedro Reyes</td>
+                    <td>Maintenance</td>
+                </tr>
+            </table>
+
+            <div class="map-section">
+                <h2>Live Truck</h2>
+                <div id="map"></div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="map.js"></script>
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAmt79EZqOGNo68jeYEMQcjWW_Yi2TlwKU&callback=initMap" async defer></script>
+
+
+</body>
+</html>
